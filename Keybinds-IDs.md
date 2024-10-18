@@ -19,3 +19,7 @@
 * **Hotbar Slot 1 to 9:** key.hotbar.1 to key.hotbar.9
 * **Open/Close Inventory:** key.inventory
 * **Swap Item With Off Hands:** key.swapOffhand
+
+### Creative: key.swapOffhand
+* **Save Toolbar Activator:** key.saveToolbarActivator
+* **Load Toolbar Activator:** key.loadToolbarActivator
