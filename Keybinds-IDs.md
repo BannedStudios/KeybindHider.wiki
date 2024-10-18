@@ -30,3 +30,9 @@
 * **Open Command:** key.command
 * **Social Interactions Screen:** key.socialInteractions
 
+### Miscellaneous: key.categories.misc
+* **Advancements:** key.advancements
+* **Take Screenshot:** key.screenshot
+* **Toggle Cinematic Camera:** key.smoothCamera
+* **Toggle Fullscreen:** key.fullscreen
+* **Toggle Perspective:** key.togglePerspective
