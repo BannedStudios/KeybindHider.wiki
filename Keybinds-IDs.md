@@ -13,3 +13,9 @@
 * **Attack/Destroy:** key.attack
 * **Pick Block:** key.pickItem
 * **Use Item/Place Blocks:** key.use
+
+### Inventory: key.categories.inventory
+* **Drop Selected Item:** key.drop
+* **Hotbar Slot 1 to 9:** key.hotbar.1 to key.hotbar.9
+* **Open/Close Inventory:** key.inventory
+* **Swap Item With Off Hands:** key.swapOffhand
