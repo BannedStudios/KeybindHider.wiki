@@ -20,6 +20,6 @@
 * **Open/Close Inventory:** key.inventory
 * **Swap Item With Off Hands:** key.swapOffhand
 
-### Creative: key.swapOffhand
+### Creative: key.categories.creative
 * **Save Toolbar Activator:** key.saveToolbarActivator
 * **Load Toolbar Activator:** key.loadToolbarActivator
