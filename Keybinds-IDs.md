@@ -23,3 +23,10 @@
 ### Creative: key.categories.creative
 * **Save Toolbar Activator:** key.saveToolbarActivator
 * **Load Toolbar Activator:** key.loadToolbarActivator
+
+### Multiplayer: key.categories.creative
+* **List Players:** key.playerlist
+* **Open Chat:** key.chat
+* **Open Command:** key.command
+* **Social Interactions Screen:** key.socialInteractions
+
