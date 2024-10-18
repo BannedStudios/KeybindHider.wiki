@@ -33,4 +33,4 @@ Example:
 }
 ```
 
-If you want to know the IDs of the Minecraft keybinds, you can go here.
+If you want to know the IDs of the Minecraft keybinds, you can go [here](https://github.com/BanGameStudios/KeybindHider/wiki/Keybinds-IDs).
