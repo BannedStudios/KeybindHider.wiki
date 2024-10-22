@@ -4,6 +4,8 @@ This mod consists of a system in which, through a configuration file, it allows 
 
 The mod only **HIDES** the keybinds, if you want them to be non-functional you can unbind them before hiding them.
 
+_The mod is only needed on the client side._
+
 # Configuration
 
 In order to configure the mod you will first have to find the `keybindhider.json` file in the `./minecraft/config` folder.
